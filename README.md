@@ -54,10 +54,11 @@ Each sample is classified as either:
 
 ---
 
-## Repository Structure
+## Project Structure
 
 ```text
 predictive-modeling-pipeline/
+├── README.md
 ├── requirements.txt
 ├── notebooks/
 │   └── classification.ipynb
@@ -65,6 +66,11 @@ predictive-modeling-pipeline/
 │   └── report.pdf
 └── images/
 ```
+- **README.md** provides an overview of the project, setup instructions and includes the documentation.
+- **requirements.txt** lists the Python dependencies required to run the project.
+- **notebooks/** contains the Jupyter notebook implementing the complete machine learning workflow.
+- **reports/** contains the technical report describing the methodology and results.
+- **images/** contains exported visualizations generated during the analysis, including plots, heatmaps, confusion matrices, ROC curves and PCA visualizations.
 
 ---
 
@@ -107,7 +113,7 @@ notebooks/classification.ipynb
 
 ## Dependencies
 
-The required Python packages are listed in `requirements.txt`.
+The required Python packages are listed in [`requirements.txt`](https://github.com/issaanita/predictive-modeling-pipeline/blob/main/requirements.txt)
 
 - Jupyter
 - Matplotlib
@@ -127,8 +133,5 @@ Performance is analyzed using standard classification metrics together with visu
 
 ## Report
 
-A detailed technical report describing the methodology, implementation, experiments, results and conclusions is available in:
-
-```text
-reports/report.pdf
-```
+A detailed technical report describing the methodology, implementation, experiments, results and conclusions is available in:  
+[`reports/report.pdf`](https://github.com/issaanita/predictive-modeling-pipeline/blob/main/reports/report.pdf)
